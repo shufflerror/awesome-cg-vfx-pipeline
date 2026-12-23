@@ -87,6 +87,10 @@ Any contribution is welcome!
 * [Graphite](https://graphite.rs/) - 2D raster & vector editor that melds traditional layers & tools with a modern node-based procedural workflow.
 * [PixiEditor](https://pixieditor.net/) - Universal 2D Graphics Editor one to rule them all (procedural graphics with Node Graph, Image Editing, Vectors, Pixel Art, Animations).
 * [Pinta](https://www.pinta-project.com/) - open-source program for drawing and image editing.
+* [FilterJS](https://github.com/CosmoMyzrailGorynych/FilterJS) - A node-based procedural texture generator, written in node.js and powered by WebGL.
+* [Mixture](https://github.com/alelievr/Mixture) - A node-based tool crafted in Unity to generate all kinds of textures in realtime.
+* [NeoTextureEdit](https://neotextureedit.sourceforge.net/) - An easy to use graph-based procedural seamless texture editor.
+* [TextureLab](https://github.com/njbrown/texturelab) - Cross-platform, GPU-accelerated, node-based procedural texture generator.
 
 #### Animation
 * [Opentoonz](https://opentoonz.github.io/) - Animation production software.
@@ -113,6 +117,7 @@ Any contribution is welcome!
 * [Solvespace](https://solvespace.com/index.pl) -  parametric 3d CAD modeling tool.
 * [Gaffer](https://github.com/GafferHQ/gaffer) - Gaffer is a great toolbox, it's a VFX application that enables look developers, lighters, and compositors to easily build, tweak, iterate, and render scenes.
 * [Effekseer](https://effekseer.github.io/en/)is a tool that allows easy creation of beautiful particle effects for games and movies.
+* [NixieFX](https://github.com/azakhary/nixie-fx) - Open-source runtime and browser-based particle effects authoring tool with renderer adapters for Three.js and PixiJS.
 * [glChAoS.P](https://github.com/BrutPitt/glChAoS.P) - RealTime 3D Strange Attractors scout on GPU.
 * [Mandelbulb3D](https://github.com/thargor6/mb3d) - A program designed for the Windows platform for generating 3D views of different fractals.
 * [Mandelbulber v2](https://github.com/buddhi1980/mandelbulber2) - Mandelbulber creatively generates three-dimensional fractals.
@@ -133,6 +138,12 @@ Any contribution is welcome!
 * [Material Maker](https://rodzilla.itch.io/material-maker) - A procedural materials authoring tool based on the Godot Engine.
 * [Mesh2Motion](https://mesh2motion.org/) - FREE & open-source web application to animate your 3D models. Supports humanoid, four-legged, and bird creatures.
 * [CozyClay](https://cozyclay.org) - Open-source browser-based 3D staging and previz studio. Block a scene, pose characters, author camera moves and cuts on a timeline, and preview generated motion. Handles like the Unity Editor.
+* [Hesiod](https://github.com/ottolink-dev/Hesiod) - A desktop application for node-based procedural terrain generation.
+* [Jahshaka](https://www.jahshaka.com/) - 3D virtual reality authoring, publishing and playback platform. [Source on GitHub](https://github.com/jahshaka/Studio).
+* [Protongraph](https://github.com/protongraph/protongraph) - A node-based software for procedural 3D content creation.
+* [SculptForge](https://github.com/islandmed/SculptForge) - Digital sculpting with SubTools, subdivision levels, sculpt layers, dynamic topology, quad retopology and normal/displacement map baking. Exports OBJ, FBX, GLB and USD, with GoZ and a Blender bridge.
+* [Mint Asset Browser for Blender](https://github.com/mintdotgg/mint-blender-addon) - GPL-3.0 Blender add-on to browse and import ~5,470 free CC0 1.0 GLB 3D models, asset packs, and Gaussian splat worlds directly into Blender scenes.
+* [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) - Open-source browser-based 2D/3D architectural floor plan CAD studio with live Three.js preview and AutoCAD DXF, OBJ, and watertight STL export.
 
 ### 3D realtime engines
 
@@ -211,6 +222,7 @@ Any contribution is welcome!
 - [CloudCompare](https://www.danielgm.net/cc/) - A 3D point cloud (and triangular mesh) processing software. Open-source and designed for visualizing and editing LiDAR and photogrammetry data. Good for alignment, meshing, cleanup, segmentation, and other advanced operations.
 - [OpenScanTools](https://openscantools.com/) - A collection of open-source tools for photogrammetry, depth-sensing, and 3D reconstruction workflows. Nice rendering options for xray style.
 - [Brush](https://github.com/ArthurBrussee/brush) - is a 3D reconstruction engine using Gaussian splatting.
+- [LichtFeld-Studio](https://lichtfeld.io/) - Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.
 
 ### Photography
 
@@ -226,21 +238,32 @@ Any contribution is welcome!
 * [Cinelerra](https://www.cinelerra-gg.org/) - Cinelerra GG Infinity is a free and open source video editing software for Linux.
 * [Dailies](https://github.com/vfxpaco85/dailies/) - Wraps ffmpeg, Nuke, or RV to process video files and image sequences. Integrates with Shotgun, Ftrack, Kitsu.
 * [DJV](https://darbyjohnston.github.io/DJV/) - Professional review software for VFX, animation, and film production.
+* [dwencode](https://github.com/DreamWall-Animation/dwencode) - FFmpeg Python wrapper to encode image sequences to movies with overlay text, and to concatenate videos side-by-side or stacked for comparison.
+* [EXR Converter](https://github.com/derek-rein/exr-converter) - Desktop app and CLI for EXR to video and video to EXR conversion, built for VFX dailies, review exports, and plate round-trips. OpenColorIO throughout, camera RAW support (R3D, BRAW, ARRIRAW, ProRes RAW, CinemaDNG), slates and burn-ins, and anamorphic pixel aspect handling. Windows, macOS, and Linux. MIT.
 * [ffmpeg](https://ffmpeg.org/) - A complete, cross-platform solution to record, convert and stream audio and video.
 * [Flowblade](https://github.com/jliljebl/flowblade/) - Video Editor for Linux.
 * [Gyroflow](https://github.com/gyroflow/gyroflow/) - Video stabilization using gyroscope data.
 * [GStreamer](https://gstreamer.freedesktop.org/) - Pipeline-based multimedia framework that links together a wide variety of media processing systems to complete complex workflows.
+* [HandBrake](https://handbrake.fr/) - A tool for converting video from nearly any format to a selection of modern, widely supported codecs.
 * [Jitsi](https://github.com/jitsi) - Secure, Simple, and Scalable Video Conferences that you use as a standalone app or embed in your web application.
 * [Kdenlive](https://www.kdenlive.org) - Video editing software based on the MLT Framework, KDE and Qt.
+* [Lumit](https://github.com/luminalmvm/Lumit) - A native motion-graphics and compositing editor.
 * [LosslessCut](https://mifi.no/losslesscut/) - The Swiss Army Knife of Lossless Video/Audio Editing.
+* [Mago Studio](https://github.com/MagoStudio/MagoStudio) - Open-source desktop video editor that transforms existing footage and generates new shots with AI models running locally on your own GPU through ComfyUI.
 * [MediaPipe](https://mediapipe.dev/) - Cross-platform, customizable ML solutions for live and streaming media.
+* [floki](https://github.com/byvfx/floki) - Open-source cross-platform EXR sequence viewer in Rust with OpenColorIO color management, A/B wipes, and frame diffing.
 * [mrViewer2](https://github.com/ggarra13/mrv2) - The Professional Flipbook, Video and Audio Player.
 * [Natron](https://natron.fr) - Open Source Compositing Software For VFX and Motion Graphics.
 * [Nitro](https://github.com/BugelNiels/nitro) Powerful and flexible node editor that facilitates building complex combinations of various image processing techniques.
 * [OBS](https://github.com/obsproject/obs-studio) - software designed for capturing, compositing, encoding, recording, and streaming video content efficiently.
 * [Olive](https://www.olivevideoeditor.org/) - Non-linear video editor aiming to provide a fully-featured alternative to high-end professional video editing software.
 * [OpenShot](https://github.com/OpenShot/openshot-qt) - Award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high-quality video editing and animation solutions to the world.
+* [OpenReview](https://github.com/maruthuvfx/OpenReview) - Open-source, studio-grade VFX sequence playback, HDR color inspection, multi-source compositing comparison, and collaborative dailies review.
 * [OpenRV](https://github.com/AcademySoftwareFoundation/OpenRV) - Open-source version of RV, a digital review tool for film, TV, and games.
+* [Orkas](https://orkas.ai/agents/video-studio/?source=gh_cgwire_vfx&lang=en) - Desktop AI workspace with built-in VideoStudio for cutting and reframing supplied footage and producing timed subtitles.
+* [re-play](https://github.com/coreetgraph/re-play) - Modern player and review tool for VFX and animation (Windows, Mac, Linux). Plays EXR/DPX/ProRes, image sequences and 3D files, understands your project structure to find shots and versions, connects to production and asset managers (Kitsu, ShotGrid, Prism; ftrack and AYON coming soon) and can work with an AI through MCP. Free, Apache 2.0 (source code not published yet).
+* [RenderKit](https://github.com/Ahmed-Hindy/renderkit) - VFX-focused image-sequence-to-video converter with OpenImageIO, OpenColorIO, quality controls, CLI, and UI.
+* [ReviewMeh](https://github.com/alfonsocasadodiez/fpt_reviewMeh) - Self-hosted web review tool for ShotGrid / Flow Production Tracking. Frame-accurate player with drawings, timecoded and threaded notes, a live review room, and notes published back to ShotGrid.
 * [Shutterencoder](https://www.shutterencoder.com/) is one of the best video converter software, it handles images and audio too!
 * [Pitivi](https://www.pitivi.org/) - Beautiful and powerful video editor based on GStreamer Editing Services.
 * [qctools](http://bavc.github.io/qctools/) - A free and open-source software tool that helps users analyze and understand their digitized video files through the use of audiovisual analytics and filtering.
@@ -261,17 +284,29 @@ Any contribution is welcome!
 * [Capsule](https://github.com/Takanu/Capsule) - Blender addon to export, manage and automate to share between Blender and Unreal/Unity or other real-time engine. 
 * [Genetic Drawing](https://github.com/anopara/genetic-drawing) - Python library to generate a stylized rendering from an image.
 * [Glsl Texture](https://github.com/patriciogonzalezvivo/glslTexture) - Create textures from Glsl fragment shaders on Blender (2.8)
+* [Houdini Asset Relinker](https://github.com/Ahmed-Hindy/houdini_asset_relinker) - Houdini tool to audit and relink external texture, geometry, USD, and HDA paths.
+* [Houdini Denoise Utils](https://github.com/Ahmed-Hindy/h_denoise_utils) - GUI and CLI denoising utility built around Intel Open Image Denoise and NVIDIA OptiX.
 * [OD CopyPasteExternal](https://github.com/heimlich1024/OD_CopyPasteExternal) - Tool to easily copy/paste a geometry across 3D application like Blender <> 3DS Max <> Maya <> ... <> and more.
 * [Prisma](https://github.com/patriciogonzalezvivo/prisma) - Computational photography pipeline tool that performs multiple inferences (masks, depth, motionvectors) from any image or video.
 * [UE4 Env. project](https://github.com/UE4-OceanProject/Environment-Project) - An Environment Simulation project for Unreal Engine 4.
+* [Universal Scene Converter](https://github.com/Ahmed-Hindy/universal-scene-converter) - CLI and desktop tool for converting 3D assets between OpenUSD, FBX, OBJ, STL, and glTF.
+* [USD Optimize App](https://github.com/Ahmed-Hindy/usd-optimize-app) - CLI and GUI wrapper for OpenUSD scene optimization workflows.
 * [LYNX](https://github.com/LucaScheller/VFX-LYNX) - Free & OpenSource VFX Pipeline Tools.
+* [Materials Processor](https://github.com/Ahmed-Hindy/Materials-Processor) - Cross-DCC material ingestion and conversion tool for Houdini, Blender, Maya, and OpenUSD.
 * [qLib](https://github.com/qLab/qLib) - A procedural asset library for SideFX Houdini.
 * [SideFX Labs](https://github.com/sideeffects/SideFXLabs) - A completely free, open-source toolset geared towards assisting Houdini users with a variety of tasks commonly used for digital content creation.
+* [Substance Painter USD Creator](https://github.com/Ahmed-Hindy/Substance-Painter-Usd-Creator) - Substance Painter plugin that exports USD assets and renderer-ready material networks.
 * [trigger](https://github.com/masqu3rad3/trigger) - Operational code-driven rigging tool for Autodesk Maya.
 * [xComp](https://github.com/gugenstudio/xComp) - Image Render comparing.
 * [FreeMoCap](https://freemocap.org/) - free-and-open-source motion capture system.
 * [EasyMocap](https://github.com/zju3dv/EasyMocap?tab=readme-ov-file) - is an open-source toolbox for markerless human motion capture and novel view synthesis from RGB videos.
 * [Converseen](https://converseen.fasterland.net/) - batch image processor(convert, resize, rotate, and flip) can handle more than 100+ image formats.
+* [DwPicker](https://github.com/DreamWall-Animation/dwpicker) - Animation picker for Autodesk Maya.
+* [HDRView](https://github.com/wkjarosz/hdrview) - A research-oriented image viewer with an emphasis on examining and comparing high-dynamic range (HDR) images.
+* [ImageViewer](https://github.com/kopaka1822/ImageViewer) - HDR, PFM, DDS, KTX, EXR, PNG, JPG, BMP image viewer and tonemapper.
+* [PlumberManager](https://github.com/hasielhassan/PlumberManager) - A helper tool to design CG pipeline interactive diagrams and data flow documentation.
+* [ThumbGen](https://github.com/mogurt/ThumbGen) - Fast standalone C++ CLI thumbnail generator for OpenEXR and standard images, with OpenImageIO, OpenColorIO (ACES), Cryptomatte, Deep EXR, and Z-depth previews.
+* [Upscayl](https://upscayl.org/) - Open-source AI image upscaler for Linux, macOS and Windows.
 
 ### Low-code platforms
 
@@ -311,6 +346,8 @@ Any contribution is welcome!
 * [CGCmake](https://github.com/chadmv/cgcmake) - CMake modules for CG apps.
 * [Cortex](https://github.com/ImageEngine/cortex) - Libraries for VFX software development.
 * [Cross3D](https://github.com/blurstudio/cross3d) - Scene and node management abstraction.
+* [DCC-MCP Agent Plugins](https://github.com/dcc-mcp/dcc-mcp-agent-plugins) - Agent Skills for AI-assisted workflows in DCC applications and development of DCC-MCP adapters.
+* [Kling AI Skills & MCP Plugins](https://github.com/klingai-tech/claude-plugin) - Open-source Agent Skills and OAuth 2.1 MCP plugins for generating 4K reference plates, multi-shot pre-vis clips, and motion-controlled video in CG/VFX workflows.
 * [ExoCortex for Max 2018](https://github.com/unit-image/ExocortexCrate) - ExoCortex ported to Max 2018.
 * [mGui](https://github.com/theodox/mGui) - Portable pure-python GUI library for Maya.
 * [minq](https://github.com/theodox/minq) - Maya query language for speeding up common scene operations.
@@ -393,6 +430,7 @@ Any contribution is welcome!
 * [pfstools](http://pfstools.sourceforge.net/) - A set of command line programs for reading, writing, and manipulating high-dynamic range (HDR) images and video frames.
 * [texture-synthesis](https://github.com/EmbarkStudios/texture-synthesis) - Example-based texture synthesis written in Rust.
 * [OpenAssetIO](https://github.com/OpenAssetIO/OpenAssetIO) - Interoperability standard for tools and content management systems used in media production.
+* [QOI](https://qoiformat.org/) ([repo](https://github.com/phoboslab/qoi)) - The "Quite OK Image Format" for fast, lossless image compression.
 
 ### USD
 
@@ -414,6 +452,7 @@ Any contribution is welcome!
 * [Tsunami](https://sourceforge.net/projects/tsunami-udp/) - High-speed file transfer protocol using UDP and TCP for high-speed long-distance networks.
 * [UDT](https://udt.sourceforge.io/) - Reliable UDP based application level data transport protocol for distributed data intensive applications over wide area high-speed networks.
 * [WDT](https://github.com/facebookarchive/wdt) -  Warp speed Data Transfer (WDT) is an embeddedable library (and command line tool) aiming to transfer data between 2 systems as fast as possible over multiple TCP paths..
+* [BitMatch](https://github.com/BitmatchApp/Bitmatch) - Copies camera originals and VFX plates to multiple drives on macOS, verifies each copy with SHA-256 and can write ASC MHL inventories.
 
 ## Job schedulers
 
@@ -460,6 +499,8 @@ Any contribution is welcome!
 
 ## Content validation
 
+* [Kit OpenEXR Window Check](https://kit.chcbz.net/tools/openexr-display-data-window-check/) - Compares displayWindow and dataWindow in a local EXR header to report missing edges and overscan in pixels.
+* [USD Scene Audit](https://github.com/Ahmed-Hindy/usd-scene-audit) - Command-line OpenUSD scene checks for geometry, naming, hierarchy, materials, and authored asset references.
 * [Pyblish](http://pyblish.com/) - A Python framework that brings test-driven development to visual effects and
  triple-A game creation.
   * [Blender Pyblish](https://github.com/jasperges/pyblish-blender) - Blender Addon to integrate the Pyblish framework 
@@ -481,6 +522,7 @@ Any contribution is welcome!
 
 * [AFX](https://github.com/AuthorityFX/afx-nuke-plugins) - Everyday compositing for Nuke
 * [Cmt](https://github.com/chadmv/cmt) - Various Maya tools
+* [Comfy Pro Alpha Generator](https://github.com/rik-python/ComfyUI-Comfy-Pro-Alpha-Generator) - ComfyUI node for AI rotoscoping: click one person, get a native 4K alpha matte with hair-level edges (SAM3 + LTX-2.5 alpha-gen, EXR in/out).
 * [FTrack Hooks](https://github.com/tokejepsen/ftrack-hooks) Set of plugins for FTrack
 * [OnionSkinRenderer](https://github.com/Viele/onionSkinRenderer) - Onion Skin Renderer for Maya
 * [Palladio](https://github.com/Esri/palladio) - CityEngine Plugin for Houdini
@@ -491,7 +533,7 @@ Any contribution is welcome!
 
 ### PyCharm
 
-* [MayaCharm](https://github.com/cmcpasserby/MayaCharm) - Run and edit Maya scripts directly from PyCharm
+* [MayaReCharm](https://github.com/mathbou/MayaReCharm) ([MayaCharm](https://github.com/cmcpasserby/MayaCharm) 💀) - Run and edit Maya scripts directly from PyCharm
 * [USD](https://github.com/justint/usd-idea) - Plug-in for USD
 
 ### SublimeText
@@ -568,6 +610,7 @@ Not really efficient, you can find more links on the sys admin awesome list ; [o
 
 * [cgwiki](http://www.tokeru.com/cgwiki/)
 * [Beginning Python For Maya](https://zurbrigg.teachable.com/p/python-3-for-maya-vol-1)
+* [BlenderAPI 3D & Render Glossary](https://blenderapi.com/render-glossary/) - Free reference on rendering, shading, color and 3D file formats, with browser calculators for depth of field and sensor size, color temperature and normal maps.
 * [Blue Sky Studios Tech Blog](https://medium.com/blue-sky-tech-blog)
 * [Digital Video Introduction](https://github.com/leandromoreira/digital_video_introduction)
 * [Example of Python scripts for 3D Studio Max, Maya and Blender](https://github.com/p4vv37/3D_Software_and_Python/)
